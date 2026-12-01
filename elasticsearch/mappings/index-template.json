@@ -32,7 +32,8 @@
           "type": "ip"
         },
         "remote_addr": {
-          "type": "ip"
+          "type": "ip",
+          "ignore_malformed": true
         },
         "x_forwarded_for": {
           "type": "keyword"
